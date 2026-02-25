@@ -1,0 +1,3 @@
+CREATE DATABASE IF NOT EXISTS inventory_bogota;
+CREATE DATABASE IF NOT EXISTS inventory_cali;
+CREATE DATABASE IF NOT EXISTS inventory_medellin;
